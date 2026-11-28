@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.7.0
+
+- Liquid glass: frames, bars, menus and buttons are clear glass with a light rim; in Chrome and Edge what is behind bends around their edges (kit 1.14).
+
 ## v2.6.1
 
 - The backdrop's light is as gentle in every theme colour as in orange (kit 1.13.1).
