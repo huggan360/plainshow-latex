@@ -234,16 +234,16 @@
         },
         {
             "name": "plainshow/kit",
-            "version": "v1.15.0",
+            "version": "v1.15.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/huggan360/plainshow-kit.git",
-                "reference": "5d8da803b0430fdbec70c6a3e3881b0b21ca09c2"
+                "reference": "1c71dbeb1cc73444afe8b89c300ed2238129bf3f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/huggan360/plainshow-kit/zipball/5d8da803b0430fdbec70c6a3e3881b0b21ca09c2",
-                "reference": "5d8da803b0430fdbec70c6a3e3881b0b21ca09c2",
+                "url": "https://api.github.com/repos/huggan360/plainshow-kit/zipball/1c71dbeb1cc73444afe8b89c300ed2238129bf3f",
+                "reference": "1c71dbeb1cc73444afe8b89c300ed2238129bf3f",
                 "shasum": ""
             },
             "require": {
@@ -273,7 +273,7 @@
                 "proprietary"
             ],
             "description": "PlainShow shared kit: single sign-on client, token checks, permissions and the UI assets used by every PlainShow app.",
-            "time": "2026-11-29T13:12:26+00:00"
+            "time": "2026-11-29T13:22:19+00:00"
         },
         {
             "name": "psr/http-factory",

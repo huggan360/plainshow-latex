@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.8.1
+
+- The folded sidebar is remembered from the first moment on every site, opens at once, and shows only icons when folded; the glass costs less to draw (kit 1.15.1).
+
 ## v2.8.0
 
 - Calmer glass: no sheen or bright rim, and the inner panels are solid again; on computers the sidebar floats and folds to a rail of icons that opens when you point at it (kit 1.15).
