@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.8.0
+
+- Calmer glass: no sheen or bright rim, and the inner panels are solid again; on computers the sidebar floats and folds to a rail of icons that opens when you point at it (kit 1.15).
+
 ## v2.7.0
 
 - Liquid glass: frames, bars, menus and buttons are clear glass with a light rim; in Chrome and Edge what is behind bends around their edges (kit 1.14).
