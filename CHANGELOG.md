@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.8.2
+
+- The sidebar and the content move together: the sidebar grows and shrinks in its frame while the content changes size at the same speed (kit 1.15.2).
+
 ## v2.8.1
 
 - The folded sidebar is remembered from the first moment on every site, opens at once, and shows only icons when folded; the glass costs less to draw (kit 1.15.1).
