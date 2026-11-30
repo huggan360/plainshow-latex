@@ -35,7 +35,7 @@ latex_page_start('Projects', 'projects');
         <div class="ps-sidebar__brand">
             <a class="ps-brand" href="/"><img class="ps-brand__logo" src="/ui/brand/plainshow-logo.webp?v=<?= e(latex_ui_version()) ?>" alt="<?= ps_h('PlainShow') ?>" width="92" height="30"><span class="ps-brand__suffix"><?= ps_h('LaTeX') ?></span></a>
         </div>
-        <?php if ($canCreate): ?><button type="button" class="ps-btn ps-btn--primary ps-btn--block lx-new" data-modal-open="project-new"><i class="bx bx-plus"></i><?= ps_h('New project') ?></button><?php endif; ?>
+        <?php if ($canCreate): ?><button type="button" class="ps-btn ps-btn--primary ps-btn--block lx-new" data-modal-open="project-new" data-ps-menu-close><i class="bx bx-plus"></i><?= ps_h('New project') ?></button><?php endif; ?>
         <nav class="ps-nav lx-filters">
             <button type="button" class="ps-nav__item is-active" data-filter="all"><i class="bx bx-folder"></i><?= ps_h('All projects') ?><span class="ps-nav__count"><?= count($projects) ?></span></button>
             <button type="button" class="ps-nav__item" data-filter="mine"><i class="bx bx-user"></i><?= ps_h('Your projects') ?><span class="ps-nav__count"><?= $owned ?></span></button>

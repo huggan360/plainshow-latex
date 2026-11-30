@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d430bc9cf582682f5dff8b732d1e9385",
+    "content-hash": "5e9026be1b8d39678d5d691281712cae",
     "packages": [
         {
             "name": "cboden/ratchet",
@@ -234,16 +234,16 @@
         },
         {
             "name": "plainshow/kit",
-            "version": "v1.15.2",
+            "version": "v1.16.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/huggan360/plainshow-kit.git",
-                "reference": "caf28f76b720762b111a98a58277e2e0f9f1da0e"
+                "reference": "2849ab6fb8ea137ee968c092f907b0b5ea5fb473"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/huggan360/plainshow-kit/zipball/caf28f76b720762b111a98a58277e2e0f9f1da0e",
-                "reference": "caf28f76b720762b111a98a58277e2e0f9f1da0e",
+                "url": "https://api.github.com/repos/huggan360/plainshow-kit/zipball/2849ab6fb8ea137ee968c092f907b0b5ea5fb473",
+                "reference": "2849ab6fb8ea137ee968c092f907b0b5ea5fb473",
                 "shasum": ""
             },
             "require": {
@@ -273,7 +273,7 @@
                 "proprietary"
             ],
             "description": "PlainShow shared kit: single sign-on client, token checks, permissions and the UI assets used by every PlainShow app.",
-            "time": "2026-11-29T13:29:09+00:00"
+            "time": "2026-11-30T13:02:09+00:00"
         },
         {
             "name": "psr/http-factory",

@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.9.0
+
+- A new phone layout (kit 1.16): the top bar is only its buttons, floating as glass, and the tab bar is a floating glass pill; both slide away while you scroll down. The menu fits the visible screen and closes with a tap beside it, a swipe, Esc or its X.
+- New project in the menu closes the menu.
+
 ## v2.8.2
 
 - The sidebar and the content move together: the sidebar grows and shrinks in its frame while the content changes size at the same speed (kit 1.15.2).
