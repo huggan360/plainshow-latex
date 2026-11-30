@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.9.1
+
+- The floating glass on phones bends what is behind it, and the service switcher is clear glass (kit 1.16.1).
+
 ## v2.9.0
 
 - A new phone layout (kit 1.16): the top bar is only its buttons, floating as glass, and the tab bar is a floating glass pill; both slide away while you scroll down. The menu fits the visible screen and closes with a tap beside it, a swipe, Esc or its X.
